@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Aya assistant bot — политика конфиденциальности</title>
+<style>
+  body { font-family: system-ui, -apple-system, "Segoe UI", sans-serif; max-width: 720px; margin: 2rem auto; padding: 0 1rem; line-height: 1.55; color: #1f2328; }
+  h1, h2 { line-height: 1.25; }
+  hr { margin: 2rem 0; border: 0; border-top: 1px solid #d0d7de; }
+  a { color: #0969da; }
+</style>
+</head>
+<body>
+
+<p><a href="./">← Aya assistant bot</a></p>
+
+<h1>Политика конфиденциальности</h1>
+
+<p>Aya assistant bot (Ая) — личный Telegram-бот для небольшого круга людей, доступ выдаёт владелец бота.</p>
+
+<h2>Какие данные Google получает бот</h2>
+
+<p>Только если пользователь сам подключил аккаунт Google и только в пределах прав, которые он подтвердил на экране Google:</p>
+<ul>
+  <li><strong>Календарь</strong> — просмотр, создание и изменение событий;</li>
+  <li><strong>Google Диск, Документы, Таблицы</strong> — поиск, чтение, создание и изменение файлов;</li>
+  <li><strong>Gmail</strong> — поиск и чтение писем, черновики, отправка писем.</li>
+</ul>
+
+<h2>Как они используются</h2>
+<ul>
+  <li>Только чтобы выполнить запрос пользователя в чате с ботом: показать встречи, записать строку в таблицу, найти письмо и т. п.</li>
+  <li>Необратимые действия — отправка письма, удаление или перезапись файла — выполняются только после явного подтверждения пользователя.</li>
+  <li>Для понимания запроса бот использует языковую модель Claude (Anthropic, API). Фрагменты данных Google, нужные для ответа, передаются модели вместе с запросом. По условиям API они не используются для обучения моделей.</li>
+  <li>Данные не продаются, не используются для рекламы и не передаются третьим лицам, кроме описанного выше.</li>
+  <li>Использование данных, полученных через API Google, соответствует <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API Services User Data Policy</a>, включая требования Limited Use.</li>
+</ul>
+
+<h2>Где и как хранятся</h2>
+<ul>
+  <li>Ключ доступа к Google (refresh token) хранится в зашифрованной базе данных на сервере бота. Модели и истории переписки он не передаётся.</li>
+  <li>Содержимое писем и файлов бот отдельно не хранит. Фрагменты, которые попали в ответ бота, остаются в истории переписки с ботом на том же сервере.</li>
+</ul>
+
+<h2>Как отключить и удалить</h2>
+<ul>
+  <li>Команда отключения Google в самом боте — ключ доступа удаляется из базы.</li>
+  <li>Или в настройках аккаунта Google: <a href="https://myaccount.google.com/permissions">myaccount.google.com/permissions</a> — отозвать доступ приложения.</li>
+  <li>Чтобы удалить историю переписки, напишите владельцу бота.</li>
+</ul>
+
+<hr>
+
+<h2>English</h2>
+
+<p><strong>What Google data the bot accesses.</strong> Only after the user connects their Google account, and only within the permissions they approve on Google's consent screen: Calendar (view, create, edit events); Drive, Docs and Sheets (search, read, create and edit files); Gmail (search and read messages, drafts, sending).</p>
+
+<p><strong>How it is used.</strong> Only to carry out the user's own requests in the chat with the bot. Irreversible actions (sending an email, deleting or overwriting a file) require the user's explicit confirmation. To understand requests the bot uses the Claude language model via the Anthropic API; the parts of Google data needed for a reply are sent to the model with the request and, under the API terms, are not used for model training. Data is not sold, not used for advertising and not shared with other third parties. The use and transfer of information received from Google APIs adheres to the <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API Services User Data Policy</a>, including the Limited Use requirements.</p>
+
+<p><strong>Storage.</strong> The Google refresh token is stored in an encrypted database on the bot's server and is never shown to the model or written to chat history. Email and file contents are not stored separately; fragments that appear in the bot's replies remain in the chat history on the same server.</p>
+
+<p><strong>Revoking access.</strong> Use the disconnect command in the bot (the token is deleted), or revoke access at <a href="https://myaccount.google.com/permissions">myaccount.google.com/permissions</a>. To delete chat history, contact the bot owner.</p>
+
+</body>
+</html>
